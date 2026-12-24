@@ -1,6 +1,6 @@
 # 🚌 Patras Bus (CLI)
 
-This Python script uses the REST API provided by https://patra.citybus.gr/el/stops to estimate when buses will arrive at a particular stop in Patras, Greece. It was created for personal use between 2023 and 2025 to aid with my transportation as a student on Patras's 601 and 609 lines which go to the University and city center respectivelty. It acts as a replacement to the official bus stop site which was (and still is) extremely show and hard to navigate, as it loads too many irrelevant lines at once. It's intended to be run on the go, on an Android phone, and specifically within the [Termux terminal emulator](https://termux.dev/en/).
+This Python script uses the REST API provided by https://patra.citybus.gr/el/stops to estimate when buses will arrive at a particular stop in Patras, Greece. It was created for personal use between 2023 and 2025 to aid with my transportation as a student on Patras's 601 and 609 lines which go to the University and city center respectively. It acts as a replacement to the official bus stop site which was (and still is) extremely slow and hard to navigate, as it loads too many irrelevant lines at once. It's intended to be run on the go, on an Android phone, and specifically within the [Termux terminal emulator](https://termux.dev/en/).
 
 > [!NOTE]
 > This script was later upgraded into an [Android app](https://github.com/PKalozoumis/patras-bus-android) with some extra features and better user experience
